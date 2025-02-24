@@ -3,7 +3,7 @@ Sometimes the robot doesn't quite seem to operate well.
 This page is dedicated towards documenting common issues and their quick fixes
 
 # Driver Station Doesn't Compile Code Due to CANID Motors
-This error usually happens when you instantiate a motor which isn't being recognized by the driver station.  This typically means that that specific motor is likely physically disconnected from the RoboRIO
+This error usually happens when you instantiate a motor which isn't being recognized by the driver station.  This typically means that specific motor is likely physically disconnected from the RoboRIO
 
 To fix this issue, comment out any lines of code references or instantiating that CANID Motor
 

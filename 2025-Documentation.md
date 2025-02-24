@@ -24,11 +24,11 @@ When creating pages, please be sure to detail what every (non-commented) method 
 Controls the robot arm used to knock off algae. Uses a Spark Flex motor with ID 9 and two limit switches (bottom and top) on channels 4 and 5 respectively. Operated by the right joystick of the operator controller.  
   
   
-### Initial() method
+### Initial()
 Calls the (potentially poorly named) initialize method from SparkConfigure.java.  
 ### getArmBottomLS() method
 Returns the **value** (boolean) of the limit switch for the bottom of the arm. This is "normally open," meaning code is executed when the switch is actuated and the circuit is closed.  
-### getArmTopLS() method
+### getArmTopLS()
 Same as above but for the LS at the peak of the arm's reach  
-### SetSpeed() method 
+### SetSpeed(double speed) 
 Sets the speed of the algae arm based on the value (speed) passed into the method from Robot.java. It is halved and negated to account for the xbox controller and to make the arm less sensitive. The speed value is from 0 to 1.

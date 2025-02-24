@@ -3,19 +3,19 @@ Use the table of contents to move from page to page.
 When creating pages, please be sure to detail what every (non-commented) method does and feel free to explain why certain methods are commented if necessary.
 
 # Contents
-## Subroutines
-* AlgaeArm.java
-* AlgaeWheel.java
-* Autonomous.java
-* Camera.java
-* Controllers.txt
-* Driving.java
-* Elevator.java (and Elevator.txt)
-* Shooter.java
-* SparkConfigure.java
-## Base folder
-* Main.java
-* Robot.java
-## Vendor dependencies
-* REVlib.json
-* WPILibNewCommands.json
+1. Subroutines
+ a. AlgaeArm.java
+ b. AlgaeWheel.java
+ c. Autonomous.java
+ d. Camera.java
+ e. Controllers.txt
+ f. Driving.java
+ g. Elevator.java (and Elevator.txt)
+ h. Shooter.java
+ i. SparkConfigure.java
+2. Base folder
+ a. Main.java
+ b. Robot.java
+3. Vendor dependencies
+ a. REVlib.json
+ b. WPILibNewCommands.json

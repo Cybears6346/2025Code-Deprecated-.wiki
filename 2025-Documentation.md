@@ -1,5 +1,5 @@
 All 2025 code should be documented and explained in this page, file by file.  
-Use the table of contents on the right to move from page to page.  
+Use the table of contents on the right to move from method to method.
 When creating pages, please be sure to detail what every (non-commented) method does and feel free to explain why certain methods are commented if necessary.
 
 # Subroutines

@@ -2,12 +2,12 @@ Sometimes the robot doesn't quiet seem to operate well.
 
 This page is dedicated towards documenting common issues and their quick fixes
 
-#Driver Station Doesn't Compile Code Due to CANID Motors
+# Driver Station Doesn't Compile Code Due to CANID Motors
 This error usually happens when you instantiate a motor which isn't being recognized by the driver station.  This typically means that that specific motor is likely physically disconnected from the RoboRIO
 
 To fix this issue, comment out any lines of code references or instantiating that CANID Motor
 
-#Some Mechanism is Automatically Moving on its Own
+# Some Mechanism is Automatically Moving on its Own
 If you ever encounter an Arm moving on its own or some other mechanism, check if that mechanism is dependent or utilizes a limit switch
 
 If it is using a limit switch in code, check 3 things

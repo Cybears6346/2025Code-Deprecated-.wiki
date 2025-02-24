@@ -4,7 +4,7 @@ When creating pages, please be sure to detail what every (non-commented) method 
 
 # Contents  
 [1. Subroutines](https://github.com/Cybears6346/2025Code/wiki/2025-Documentation#subroutines)  
-[a. AlgaeArm.java](https://github.com/Cybears6346/2025Code/wiki/2025-Documentation#subroutines)  
+[ a. AlgaeArm.java](https://github.com/Cybears6346/2025Code/wiki/2025-Documentation#subroutines)  
  b. AlgaeWheel.java  
  c. Autonomous.java  
  d. Camera.java  

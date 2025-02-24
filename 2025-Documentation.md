@@ -19,3 +19,10 @@ When creating pages, please be sure to detail what every (non-commented) method 
 3. Vendor dependencies  
  a. REVlib.json  
  b. WPILibNewCommands.json  
+# Subroutines
+## AlgaeArm.java
+Controls the robot arm used to knock off algae. Uses a Spark Flex motor with ID 9 and two limit switches (bottom and top) on channels 4 and 5 respectively.  
+  
+  
+Initial() method - Calls the (potentially poorly named) initialize method from SparkConfigure.java  
+getArmBottomLS() method - Returns the **value** (boolean) of the limit switch for the bottom of the arm.  

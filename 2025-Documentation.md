@@ -15,3 +15,15 @@ Returns the **value** (boolean) of the limit switch for the bottom of the arm. T
 Same as above but for the LS at the peak of the arm's reach  
 ### SetSpeed(double speed) 
 Sets the speed of the algae arm based on the value (speed) passed into the method from Robot.java. It is halved and negated to account for the xbox controller and to make the arm less sensitive. The speed value is from 0 to 1.
+  
+  
+## AlgaeWheel.java  
+Controls the wheels on the algae arm used for rolling the algae out of the reef and for picking up the algae by squeezing it. Uses a Spark Flex motor with ID 10. The relative encoder and limit switch (named LS_elevator) are unused. Operated by the A and B button of the operator controller.
+  
+  
+### Initial()  
+Calls the initialize method from SparkConfigure.java
+### SetSpeed (double speed)
+Sets the speed of the wheel based on the value (speed) passed into the method from Robot.java. The speed value is from 0 to 1.  
+### getEncoder()  
+Gets the position value of the algae wheel motor's encoder. This method is currently unused.

@@ -15,3 +15,8 @@ If it is using a limit switch in code, check 3 things
 2) Check the mode of the limit switch.  Limit switches have two modes, set to false when touched, or set to true when touched; Try either 
 3) Is it disconnected? A disconnected limit switch WILL mess up the code.  Just comment out the limit switch code if you can not connect the limit switch to the RoboRio.
 
+# "The startCompetiton() method (or methods called by it) should have handled the exception above"
+
+Are you trying to run teleoperated code?
+If you are and you're getting this error, double check the driverstation mode.  You are most likely in "Autonomous" mode.  Swap back to "Teleoperator" mode
+

@@ -1,6 +1,6 @@
 ### Welcome to the 6346 Code documentation wiki for 2025 Reefscape!
-Use the sidebar on the right to navigate.
-https://prod.liveshare.vsengsaas.visualstudio.com/join?685C16BFDA5FF43503524FA7810566AD0F5D
+Use the sidebar on the right to navigate.   
+https://prod.liveshare.vsengsaas.visualstudio.com/join?9C90392CF77697D4205FF48B1A9865F60BD3
 
 
 Created by: 
